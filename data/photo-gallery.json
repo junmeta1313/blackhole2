@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA18842",
+    "slot": "photos-83149",
+    "nasaId": "PIA18842",
+    "title": "Mass Chart for Dead Stars and Black Holes",
+    "url": "https://images-assets.nasa.gov/image/PIA18842/PIA18842~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-11-30",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA18842",
+    "publishedAt": "2026-11-29T22:15:18.084Z"
+  },
+  {
     "id": "nasa-GSFC_20171208_Archive_e000149",
     "slot": "photos-83147",
     "nasaId": "GSFC_20171208_Archive_e000149",
