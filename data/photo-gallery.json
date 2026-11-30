@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA04231",
+    "slot": "photos-83151",
+    "nasaId": "PIA04231",
+    "title": "White Dwarf Stars",
+    "url": "https://images-assets.nasa.gov/image/PIA04231/PIA04231~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-11-30",
+    "credit": "NASA and H. Richer University of British Columbia, credit for ground-based photo: NOAO/AURA/NSF",
+    "sourceUrl": "https://images.nasa.gov/details/PIA04231",
+    "publishedAt": "2026-11-30T14:20:17.236Z"
+  },
+  {
     "id": "nasa-PIA18842",
     "slot": "photos-83149",
     "nasaId": "PIA18842",
