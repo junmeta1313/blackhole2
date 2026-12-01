@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA08332",
+    "slot": "photos-83154",
+    "nasaId": "PIA08332",
+    "title": "Looking Saturn in the Eye",
+    "url": "https://images-assets.nasa.gov/image/PIA08332/PIA08332~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-01",
+    "credit": "NASA/JPL/Space Science Institute",
+    "sourceUrl": "https://images.nasa.gov/details/PIA08332",
+    "publishedAt": "2026-12-01T06:04:03.912Z"
+  },
+  {
     "id": "nasa-PIA04231",
     "slot": "photos-83151",
     "nasaId": "PIA04231",
