@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA17563",
+    "slot": "photos-83163",
+    "nasaId": "PIA17563",
+    "title": "Crab Nebula, as Seen by Herschel and Hubble",
+    "url": "https://images-assets.nasa.gov/image/PIA17563/PIA17563~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-03",
+    "credit": "ESA/Herschel/PACS/MESS Key Programme Supernova Remnant Team; NASA, ESA and Allison Loll/Jeff Hester Arizona State University",
+    "sourceUrl": "https://images.nasa.gov/details/PIA17563",
+    "publishedAt": "2026-12-03T11:59:45.944Z"
+  },
+  {
     "id": "nasa-PIA18836",
     "slot": "photos-83158",
     "nasaId": "PIA18836",
