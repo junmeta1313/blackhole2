@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA10116",
+    "slot": "photos-83166",
+    "nasaId": "PIA10116",
+    "title": "NGC 1316",
+    "url": "https://images-assets.nasa.gov/image/PIA10116/PIA10116~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-04",
+    "credit": "NASA/JPL-Caltech/CTIO",
+    "sourceUrl": "https://images.nasa.gov/details/PIA10116",
+    "publishedAt": "2026-12-04T08:46:18.840Z"
+  },
+  {
     "id": "nasa-PIA17563",
     "slot": "photos-83163",
     "nasaId": "PIA17563",
