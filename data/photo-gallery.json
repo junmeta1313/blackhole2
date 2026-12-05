@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA23864",
+    "slot": "photos-83170",
+    "nasaId": "PIA23864",
+    "title": "Black Hole Corona's Disappearing Act (Illustration)",
+    "url": "https://images-assets.nasa.gov/image/PIA23864/PIA23864~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-05",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA23864",
+    "publishedAt": "2026-12-05T03:01:23.186Z"
+  },
+  {
     "id": "nasa-GSFC_20171208_Archive_e000052",
     "slot": "photos-83168",
     "nasaId": "GSFC_20171208_Archive_e000052",
