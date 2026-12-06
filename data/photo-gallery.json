@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA13064",
+    "slot": "photos-83175",
+    "nasaId": "PIA13064",
+    "title": "Star Clusters Young and Old, Near and Far",
+    "url": "https://images-assets.nasa.gov/image/PIA13064/PIA13064~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-06",
+    "credit": "NASA/JPL-Caltech/UCLA",
+    "sourceUrl": "https://images.nasa.gov/details/PIA13064",
+    "publishedAt": "2026-12-06T12:32:21.323Z"
+  },
+  {
     "id": "nasa-0300607",
     "slot": "photos-83173",
     "nasaId": "0300607",
