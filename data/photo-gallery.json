@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-0203048",
+    "slot": "photos-83186",
+    "nasaId": "0203048",
+    "title": "Space Science",
+    "url": "https://images-assets.nasa.gov/image/0203048/0203048~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-09",
+    "credit": "MSFC",
+    "sourceUrl": "https://images.nasa.gov/details/0203048",
+    "publishedAt": "2026-12-09T06:04:41.439Z"
+  },
+  {
     "id": "nasa-KSC-2012-3161",
     "slot": "photos-83185",
     "nasaId": "KSC-2012-3161",
