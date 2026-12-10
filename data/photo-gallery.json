@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA14090",
+    "slot": "photos-83189",
+    "nasaId": "PIA14090",
+    "title": "Little Galaxies Pack a Big Punch",
+    "url": "https://images-assets.nasa.gov/image/PIA14090/PIA14090~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-10",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA14090",
+    "publishedAt": "2026-12-10T00:20:03.616Z"
+  },
+  {
     "id": "nasa-0203048",
     "slot": "photos-83186",
     "nasaId": "0203048",
