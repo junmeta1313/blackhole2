@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA16613",
+    "slot": "photos-83192",
+    "nasaId": "PIA16613",
+    "title": "Dwarf Galaxy Spotted",
+    "url": "https://images-assets.nasa.gov/image/PIA16613/PIA16613~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-11",
+    "credit": "NASA Goddard Space Flight Center/ESO/JPL-Caltech/DSS",
+    "sourceUrl": "https://images.nasa.gov/details/PIA16613",
+    "publishedAt": "2026-12-10T18:51:22.760Z"
+  },
+  {
     "id": "nasa-PIA14090",
     "slot": "photos-83189",
     "nasaId": "PIA14090",
