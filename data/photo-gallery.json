@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA11213",
+    "slot": "photos-83207",
+    "nasaId": "PIA11213",
+    "title": "Supernova Flashback",
+    "url": "https://images-assets.nasa.gov/image/PIA11213/PIA11213~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-14",
+    "credit": "NASA/JPL-Caltech/E. Dwek and R. Arendt",
+    "sourceUrl": "https://images.nasa.gov/details/PIA11213",
+    "publishedAt": "2026-12-14T09:40:05.058Z"
+  },
+  {
     "id": "nasa-PIA01973",
     "slot": "photos-83204",
     "nasaId": "PIA01973",
