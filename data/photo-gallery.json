@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA08696",
+    "slot": "photos-83214",
+    "nasaId": "PIA08696",
+    "title": "An Unwelcome Place for New Stars artist concept",
+    "url": "https://images-assets.nasa.gov/image/PIA08696/PIA08696~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-16",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA08696",
+    "publishedAt": "2026-12-16T07:26:53.322Z"
+  },
+  {
     "id": "nasa-PIA10955",
     "slot": "photos-83211",
     "nasaId": "PIA10955",
