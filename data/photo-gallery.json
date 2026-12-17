@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA15632",
+    "slot": "photos-83220",
+    "nasaId": "PIA15632",
+    "title": "Bringing Black Holes Into Focus",
+    "url": "https://images-assets.nasa.gov/image/PIA15632/PIA15632~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-18",
+    "credit": "ESA/NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA15632",
+    "publishedAt": "2026-12-17T19:55:38.790Z"
+  },
+  {
     "id": "nasa-PIA16696",
     "slot": "photos-83219",
     "nasaId": "PIA16696",
