@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA13845",
+    "slot": "photos-83221",
+    "nasaId": "PIA13845",
+    "title": "North America Nebula in Different Lights",
+    "url": "https://images-assets.nasa.gov/image/PIA13845/PIA13845~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-18",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA13845",
+    "publishedAt": "2026-12-18T00:57:44.900Z"
+  },
+  {
     "id": "nasa-PIA15632",
     "slot": "photos-83220",
     "nasaId": "PIA15632",
