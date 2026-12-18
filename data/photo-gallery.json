@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA13844",
+    "slot": "photos-83223",
+    "nasaId": "PIA13844",
+    "title": "An Extended Stellar Family",
+    "url": "https://images-assets.nasa.gov/image/PIA13844/PIA13844~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-18",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA13844",
+    "publishedAt": "2026-12-18T09:59:38.158Z"
+  },
+  {
     "id": "nasa-PIA13845",
     "slot": "photos-83221",
     "nasaId": "PIA13845",
