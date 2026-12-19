@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA07646",
+    "slot": "photos-83227",
+    "nasaId": "PIA07646",
+    "title": "Pensive Saturn",
+    "url": "https://images-assets.nasa.gov/image/PIA07646/PIA07646~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-19",
+    "credit": "NASA/JPL/Space Science Institute",
+    "sourceUrl": "https://images.nasa.gov/details/PIA07646",
+    "publishedAt": "2026-12-19T09:36:23.673Z"
+  },
+  {
     "id": "nasa-PIA03162",
     "slot": "photos-83225",
     "nasaId": "PIA03162",
