@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA06479",
+    "slot": "photos-83229",
+    "nasaId": "PIA06479",
+    "title": "Catching Saturn Waves",
+    "url": "https://images-assets.nasa.gov/image/PIA06479/PIA06479~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-20",
+    "credit": "NASA/JPL/Space Science Institute",
+    "sourceUrl": "https://images.nasa.gov/details/PIA06479",
+    "publishedAt": "2026-12-19T23:58:43.851Z"
+  },
+  {
     "id": "nasa-PIA03560",
     "slot": "photos-83228",
     "nasaId": "PIA03560",
