@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA12982",
+    "slot": "photos-83231",
+    "nasaId": "PIA12982",
+    "title": "Dusty Dead Star",
+    "url": "https://images-assets.nasa.gov/image/PIA12982/PIA12982~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-20",
+    "credit": "NASA/CXC/JPL-Caltech/Harvard-Smithsonian CfA",
+    "sourceUrl": "https://images.nasa.gov/details/PIA12982",
+    "publishedAt": "2026-12-20T09:42:27.426Z"
+  },
+  {
     "id": "nasa-PIA06479",
     "slot": "photos-83229",
     "nasaId": "PIA06479",
