@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA21089",
+    "slot": "photos-83232",
+    "nasaId": "PIA21089",
+    "title": "Supernova SN 2014C X-ray",
+    "url": "https://images-assets.nasa.gov/image/PIA21089/PIA21089~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-21",
+    "credit": "NASA/CXC/CIERA/R.Margutti et al",
+    "sourceUrl": "https://images.nasa.gov/details/PIA21089",
+    "publishedAt": "2026-12-20T19:33:02.780Z"
+  },
+  {
     "id": "nasa-PIA12982",
     "slot": "photos-83231",
     "nasaId": "PIA12982",
