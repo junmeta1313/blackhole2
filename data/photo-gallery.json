@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA15658",
+    "slot": "photos-83237",
+    "nasaId": "PIA15658",
+    "title": "NGC 7293, the Helix Nebula",
+    "url": "https://images-assets.nasa.gov/image/PIA15658/PIA15658~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-22",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA15658",
+    "publishedAt": "2026-12-21T22:43:35.920Z"
+  },
+  {
     "id": "nasa-PIA04216",
     "slot": "photos-83235",
     "nasaId": "PIA04216",
