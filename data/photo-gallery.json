@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA04216",
+    "slot": "photos-83235",
+    "nasaId": "PIA04216",
+    "title": "Ant Nebula",
+    "url": "https://images-assets.nasa.gov/image/PIA04216/PIA04216~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-21",
+    "credit": "NASA/Space Telescope Science Institute",
+    "sourceUrl": "https://images.nasa.gov/details/PIA04216",
+    "publishedAt": "2026-12-21T11:08:13.434Z"
+  },
+  {
     "id": "nasa-ARC-2010-ACD10-0054-007",
     "slot": "photos-83233",
     "nasaId": "ARC-2010-ACD10-0054-007",
