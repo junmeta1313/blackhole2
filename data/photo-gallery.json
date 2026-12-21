@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-ARC-2010-ACD10-0054-007",
+    "slot": "photos-83233",
+    "nasaId": "ARC-2010-ACD10-0054-007",
+    "title": "ARC-2010-ACD10-0054-007",
+    "url": "https://images-assets.nasa.gov/image/ARC-2010-ACD10-0054-007/ARC-2010-ACD10-0054-007~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-21",
+    "credit": "Dominic Hart",
+    "sourceUrl": "https://images.nasa.gov/details/ARC-2010-ACD10-0054-007",
+    "publishedAt": "2026-12-21T00:41:06.428Z"
+  },
+  {
     "id": "nasa-PIA21089",
     "slot": "photos-83232",
     "nasaId": "PIA21089",
