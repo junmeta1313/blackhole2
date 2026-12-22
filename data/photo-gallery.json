@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA06854",
+    "slot": "photos-83239",
+    "nasaId": "PIA06854",
+    "title": "Fire within the Antennae Galaxies",
+    "url": "https://images-assets.nasa.gov/image/PIA06854/PIA06854~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-22",
+    "credit": "NASA/JPL-Caltech/Harvard-Smithsonian CfA/NOAO/AURA",
+    "sourceUrl": "https://images.nasa.gov/details/PIA06854",
+    "publishedAt": "2026-12-22T10:42:54.542Z"
+  },
+  {
     "id": "nasa-PIA15658",
     "slot": "photos-83237",
     "nasaId": "PIA15658",
