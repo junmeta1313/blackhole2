@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-iss043e125469",
+    "slot": "photos-83247",
+    "nasaId": "iss043e125469",
+    "title": "Earth observation taken by the Expedition 43 crew",
+    "url": "https://images-assets.nasa.gov/image/iss043e125469/iss043e125469~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-24",
+    "credit": "JSC",
+    "sourceUrl": "https://images.nasa.gov/details/iss043e125469",
+    "publishedAt": "2026-12-24T10:52:39.568Z"
+  },
+  {
     "id": "nasa-hubble-checks-out-a-home-for-old-stars_23521659649_o",
     "slot": "photos-83245",
     "nasaId": "hubble-checks-out-a-home-for-old-stars_23521659649_o",
