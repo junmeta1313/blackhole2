@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA01378",
+    "slot": "photos-83252",
+    "nasaId": "PIA01378",
+    "title": "Saturn Ribbonlike Cloud Structure",
+    "url": "https://images-assets.nasa.gov/image/PIA01378/PIA01378~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-26",
+    "credit": "NASA/JPL",
+    "sourceUrl": "https://images.nasa.gov/details/PIA01378",
+    "publishedAt": "2026-12-25T20:49:37.280Z"
+  },
+  {
     "id": "nasa-PIA02225",
     "slot": "photos-83251",
     "nasaId": "PIA02225",
