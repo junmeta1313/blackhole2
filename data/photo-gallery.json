@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA02225",
+    "slot": "photos-83251",
+    "nasaId": "PIA02225",
+    "title": "Saturn Approach - Full Disk",
+    "url": "https://images-assets.nasa.gov/image/PIA02225/PIA02225~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-25",
+    "credit": "NASA/JPL",
+    "sourceUrl": "https://images.nasa.gov/details/PIA02225",
+    "publishedAt": "2026-12-25T11:01:06.801Z"
+  },
+  {
     "id": "nasa-PIA07008",
     "slot": "photos-83249",
     "nasaId": "PIA07008",
