@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA07008",
+    "slot": "photos-83249",
+    "nasaId": "PIA07008",
+    "title": "Saturn Hot Spot",
+    "url": "https://images-assets.nasa.gov/image/PIA07008/PIA07008~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-25",
+    "credit": "NASA/JPL",
+    "sourceUrl": "https://images.nasa.gov/details/PIA07008",
+    "publishedAt": "2026-12-25T01:43:26.112Z"
+  },
+  {
     "id": "nasa-PIA15801",
     "slot": "photos-83248",
     "nasaId": "PIA15801",
