@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-0200145",
+    "slot": "photos-83256",
+    "nasaId": "0200145",
+    "title": "History of Chandra X-Ray Observatory",
+    "url": "https://images-assets.nasa.gov/image/0200145/0200145~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-27",
+    "credit": "MSFC",
+    "sourceUrl": "https://images.nasa.gov/details/0200145",
+    "publishedAt": "2026-12-26T19:39:35.119Z"
+  },
+  {
     "id": "nasa-stsci-h-p1708c-m-2000x2000",
     "slot": "photos-83255",
     "nasaId": "stsci-h-p1708c-m-2000x2000",
