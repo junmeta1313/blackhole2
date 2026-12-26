@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-stsci-h-p1708c-m-2000x2000",
+    "slot": "photos-83255",
+    "nasaId": "stsci-h-p1708c-m-2000x2000",
+    "title": "The Dawn of a New Era for Supernova 1987A",
+    "url": "https://images-assets.nasa.gov/image/stsci-h-p1708c-m-2000x2000/stsci-h-p1708c-m-2000x2000~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-26",
+    "credit": "Space Telescope Science Institute Office of Public Outreach",
+    "sourceUrl": "https://images.nasa.gov/details/stsci-h-p1708c-m-2000x2000",
+    "publishedAt": "2026-12-26T10:33:25.575Z"
+  },
+  {
     "id": "nasa-PIA22351",
     "slot": "photos-83253",
     "nasaId": "PIA22351",
