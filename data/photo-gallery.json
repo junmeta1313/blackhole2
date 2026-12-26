@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA22351",
+    "slot": "photos-83253",
+    "nasaId": "PIA22351",
+    "title": "Kepler Beyond Planets: Finding Exploding Stars (Type Felt Supernova)",
+    "url": "https://images-assets.nasa.gov/image/PIA22351/PIA22351~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-26",
+    "credit": "NASA/JPL-Caltech",
+    "sourceUrl": "https://images.nasa.gov/details/PIA22351",
+    "publishedAt": "2026-12-26T01:41:07.904Z"
+  },
+  {
     "id": "nasa-PIA01378",
     "slot": "photos-83252",
     "nasaId": "PIA01378",
