@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA04200",
+    "slot": "photos-83259",
+    "nasaId": "PIA04200",
+    "title": "Doradus Nebula",
+    "url": "https://images-assets.nasa.gov/image/PIA04200/PIA04200~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-27",
+    "credit": "NASA, N. Walborn and J. Ma`iz-Apell`aniz (Space Telescope Science Institute), R. Barb`a (La Plata Observatory, La Plata, Argentina)",
+    "sourceUrl": "https://images.nasa.gov/details/PIA04200",
+    "publishedAt": "2026-12-27T10:40:38.522Z"
+  },
+  {
     "id": "nasa-southern_ring_nebula",
     "slot": "photos-83257",
     "nasaId": "southern_ring_nebula",
