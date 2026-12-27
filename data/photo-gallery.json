@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-southern_ring_nebula",
+    "slot": "photos-83257",
+    "nasaId": "southern_ring_nebula",
+    "title": "James Webb Space Telescope Southern Ring Nebula (NIRCam and MIRI Images Side by Side)",
+    "url": "https://images-assets.nasa.gov/image/southern_ring_nebula/southern_ring_nebula~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-27",
+    "credit": "NASA ESA CSA STScI",
+    "sourceUrl": "https://images.nasa.gov/details/southern_ring_nebula",
+    "publishedAt": "2026-12-27T01:00:23.191Z"
+  },
+  {
     "id": "nasa-0200145",
     "slot": "photos-83256",
     "nasaId": "0200145",
