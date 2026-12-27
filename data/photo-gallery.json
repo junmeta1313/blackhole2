@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA04226",
+    "slot": "photos-83260",
+    "nasaId": "PIA04226",
+    "title": "Ghost Head Nebula",
+    "url": "https://images-assets.nasa.gov/image/PIA04226/PIA04226~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-28",
+    "credit": "NASA, ESA & Mohammad Heydari-Malayeri Observatoire de Paris, France",
+    "sourceUrl": "https://images.nasa.gov/details/PIA04226",
+    "publishedAt": "2026-12-27T19:58:12.848Z"
+  },
+  {
     "id": "nasa-PIA04200",
     "slot": "photos-83259",
     "nasaId": "PIA04200",
