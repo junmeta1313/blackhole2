@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA22079",
+    "slot": "photos-83263",
+    "nasaId": "PIA22079",
+    "title": "NASA's Hubble Spots Embryonic Galaxy SPT0615-JD",
+    "url": "https://images-assets.nasa.gov/image/PIA22079/PIA22079~small.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-28",
+    "credit": "NASA/ESA/STScI/B. Salmon",
+    "sourceUrl": "https://images.nasa.gov/details/PIA22079",
+    "publishedAt": "2026-12-28T12:20:27.777Z"
+  },
+  {
     "id": "nasa-GSFC_20171208_Archive_e001151",
     "slot": "photos-83261",
     "nasaId": "GSFC_20171208_Archive_e001151",
