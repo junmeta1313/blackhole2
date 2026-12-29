@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-KSC-2011-6958",
+    "slot": "photos-83267",
+    "nasaId": "KSC-2011-6958",
+    "title": "KSC-2011-6958",
+    "url": "https://images-assets.nasa.gov/image/KSC-2011-6958/KSC-2011-6958~medium.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2026-12-29",
+    "credit": "KSC",
+    "sourceUrl": "https://images.nasa.gov/details/KSC-2011-6958",
+    "publishedAt": "2026-12-29T11:33:52.788Z"
+  },
+  {
     "id": "nasa-PIA18918",
     "slot": "photos-83265",
     "nasaId": "PIA18918",
