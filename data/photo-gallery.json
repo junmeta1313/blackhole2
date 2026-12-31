@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA06484",
+    "slot": "photos-83277",
+    "nasaId": "PIA06484",
+    "title": "Saturn Layered Bands",
+    "url": "https://images-assets.nasa.gov/image/PIA06484/PIA06484~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2027-01-01",
+    "credit": "NASA/JPL/Space Science Institute",
+    "sourceUrl": "https://images.nasa.gov/details/PIA06484",
+    "publishedAt": "2026-12-31T21:30:07.266Z"
+  },
+  {
     "id": "nasa-PIA08411",
     "slot": "photos-83275",
     "nasaId": "PIA08411",
