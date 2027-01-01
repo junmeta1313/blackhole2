@@ -1,5 +1,17 @@
 [
   {
+    "id": "nasa-PIA17839",
+    "slot": "photos-83279",
+    "nasaId": "PIA17839",
+    "title": "Adding a New Color to Palate of Cassiopeia A Images",
+    "url": "https://images-assets.nasa.gov/image/PIA17839/PIA17839~orig.jpg",
+    "author": "NASA 이미지 라이브러리",
+    "date": "2027-01-01",
+    "credit": "NASA/JPL-Caltech/CXC/SAO",
+    "sourceUrl": "https://images.nasa.gov/details/PIA17839",
+    "publishedAt": "2027-01-01T11:46:22.017Z"
+  },
+  {
     "id": "nasa-PIA06484",
     "slot": "photos-83277",
     "nasaId": "PIA06484",
